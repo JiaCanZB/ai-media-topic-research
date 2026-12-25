@@ -4,10 +4,10 @@
 
 | 仓库 | 职责 |
 |---|---|
-| [ai-media-data-feedback](https://github.com/JiaCanZB/ai-media-data-feedback-public) | 采集合规的统计，生成同一项目、同一修订的匿名快照和传输回执 |
+| [ai-media-data-feedback](https://github.com/JiaCanZB/ai-media-data-feedback) | 采集合规的统计，生成同一项目、同一修订的匿名快照和传输回执 |
 | 本仓 | 校验交接，分组比较，判断素材、时间、成本与版权，给出原创选题与证据 |
-| [ai-media-ops](https://github.com/JiaCanZB/ai-media-ops-public) | 验证选题与精确主号增长基线，生成创作 Brief 和待验收草稿；不发布 |
-| [ai-media-automation](https://github.com/JiaCanZB/ai-media-automation-public) | 定义三层 Agent、交接责任、异常和外部授权的边界 |
+| [ai-media-ops](https://github.com/JiaCanZB/ai-media-ops) | 验证选题与精确主号增长基线，生成创作 Brief 和待验收草稿；不发布 |
+| [ai-media-automation](https://github.com/JiaCanZB/ai-media-automation) | 定义三层 Agent、交接责任、异常和外部授权的边界 |
 
 ## 快速验收
 
